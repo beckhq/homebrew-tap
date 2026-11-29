@@ -1,8 +1,8 @@
 class Caisson < Formula
   desc "Daemon-shielded sibling APFS workspaces and CoW git worktrees for macOS"
   homepage "https://github.com/beckhq/caisson"
-  url "https://github.com/beckhq/caisson/releases/download/v0.2.0/caisson-v0.2.0-universal-apple-darwin.tar.gz"
-  sha256 "590cbc201a5c4d0aa453280a9adbd13b5aac0967afcd0bed5d4809868bb496cc"
+  url "https://github.com/beckhq/caisson/releases/download/v0.2.1/caisson-v0.2.1-universal-apple-darwin.tar.gz"
+  sha256 "ded749a8070508fadcc43890da48ec81a1a64b7cde61c58b06f10419f53d7f0a"
   license "MIT"
 
   depends_on :macos
