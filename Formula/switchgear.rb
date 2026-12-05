@@ -1,23 +1,23 @@
 class Switchgear < Formula
   desc "Single-binary Rust LLM traffic router, quota-pacing scheduler, and HA fleet console"
   homepage "https://github.com/beckhq/switchgear"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
-    url "https://github.com/beckhq/switchgear/releases/download/v0.2.1/switchgear-v0.2.1-universal-apple-darwin.tar.gz"
-    sha256 "1395c7af837076d57f9bd6cb004ff7287199e68212e19f520535942498b96726"
+    url "https://github.com/beckhq/switchgear/releases/download/v0.2.2/switchgear-v0.2.2-universal-apple-darwin.tar.gz"
+    sha256 "ac770720ea14b10d4cf2c1d6c75f1db74efed7aa25733de67b59f1a3301dc0cd"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/beckhq/switchgear/releases/download/v0.2.1/switchgear-v0.2.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "430840ec59f51f154526589d1e41536f2ed2121ae6e33327fbc260de571ce14"
+      url "https://github.com/beckhq/switchgear/releases/download/v0.2.2/switchgear-v0.2.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0afebdb03fcd8d10b72d290faabf96ce47cfcb5660e605e52c8bff25f31efc13"
     end
 
     on_arm do
-      url "https://github.com/beckhq/switchgear/releases/download/v0.2.1/switchgear-v0.2.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6a0a60f45932ef123561c97aa9771b8d127e273373306813d9f348f3c9a17586"
+      url "https://github.com/beckhq/switchgear/releases/download/v0.2.2/switchgear-v0.2.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1b34a7097b9c27d880d8318a6bd11ca376a08c9af9389e773bd6b90ad7d3d4da"
     end
   end
 
