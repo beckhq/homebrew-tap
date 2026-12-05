@@ -1,6 +1,14 @@
 # BeckHQ Homebrew Tap
 
-Official Homebrew tap for [BeckHQ](https://github.com/beckhq) macOS developer tools.
+Official Homebrew tap for [BeckHQ](https://github.com/beckhq) developer tools.
+
+## Install Switchgear
+
+```bash
+brew install beckhq/tap/switchgear
+```
+
+See [beckhq/switchgear](https://github.com/beckhq/switchgear) for full documentation.
 
 ## Install Caisson
 
